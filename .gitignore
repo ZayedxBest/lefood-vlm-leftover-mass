@@ -1,0 +1,18 @@
+# keys and local settings
+.env
+*.key
+*_API_KEY*.txt
+
+# data, run outputs and protected labels stay out of the repo
+data/
+runs/
+artifacts/
+reports/
+*truth_manifest*.json
+results.json
+
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
